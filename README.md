@@ -1,7 +1,5 @@
 # Thư viện Media Đa hình & Hệ thống Quản lý Kho (C++ – trọng tâm OOP)
 
-> Bản dịch tiếng Việt của **Dự án số 2** trong file `C_projects_20261.pdf`, kèm mã nguồn triển khai theo mô hình lập trình module (modular programming).
-
 ---
 
 ## 1. Yêu cầu chức năng
